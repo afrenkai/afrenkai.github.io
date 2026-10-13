@@ -140,14 +140,13 @@ TO WRITE:
 
 ## Dynamic OT
 
-
-
+## Entropic OT
 
 ## Diffusion, Super Quick
 
 ## So, what are we supposed to predict?
 
-## Yes, I'm bringing up SDEs again. Take your sensitive ass back to Model Welfare
+## Yes, I'm bringing up SDEs again.
 
 ## DDIM
 
@@ -156,7 +155,6 @@ TO WRITE:
 ## Why no one does "1-Step Sampling"
 
 ## Latent Diffusion
-
 
 ## Flow Matching
 
@@ -169,7 +167,6 @@ TO WRITE:
 ## Stochastic Interpolants
 - Boffi, Albergo
 - My Work?
-
 
 ## Velocity fields and scores "fall out" of integration
 
