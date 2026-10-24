@@ -15,11 +15,10 @@ Unless otherwise specified, every single resource here should be free except for
 
 ## Deep Learning (Pre-Attention)
 - [Karpathy RNN Blog](https://karpathy.github.io/2015/05/21/rnn-effectiveness/)
--
 
 ## Deep Learning (Post-Attention)
 - [Annotated Transformer by Sasha Rush](https://nlp.seas.harvard.edu/annotated-transformer/)
-
+- [NN Training by Karpathy](https://karpathy.github.io/2019/04/25/recipe/)
 ## Generative Modeling
 - [Original Score Matching](https://jmlr.org/papers/volume6/hyvarinen05a/hyvarinen05a.pdf)
 - [VAE](https://arxiv.org/pdf/1312.6114)
@@ -78,12 +77,16 @@ Unless otherwise specified, every single resource here should be free except for
 - [Coordinate Descent](https://arxiv.org/pdf/2509.02046)
 - [MuonH](https://arxiv.org/pdf/2606.16899v1)
 
+## Reinforcement Learning
+- [A Vision Researcher's Guide to Some RL Stuff](https://yugeten.github.io/posts/2025/01/ppogrpo/)
 
 ## Textbooks
  - [Understanding Deep Learning](https://udlbook.github.io/udlbook/) 
  - [PPMP]()
  - [Markov Chains and Mixing Times](https://pages.uoregon.edu/dlevin/MARKOV/markovmixing.pdf)
 
-## Other Gems
+## Misc. Gems
 - [Starmie](https://arxiv.org/pdf/2210.01922)
 - [Autodiff Theory and Practice](https://arxiv.org/pdf/2207.06114)
+- [Entirety of Misha Gromov's Site](https://cims.nyu.edu/~gromov/)
+- [Alex Theirry Notes](https://alexxthiery.github.io/notes/index_notes.html)
