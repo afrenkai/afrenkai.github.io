@@ -338,6 +338,7 @@ fn makeIndex(allocator: Allocator, posts: []const Post) ![]const u8 {
             "  </head>\n  <body>\n    <div class=\"site-shell\">\n      <header class=\"masthead\">\n" ++
             "        <nav class=\"site-nav\" aria-label=\"Primary navigation\">\n          <a href=\"../index.html\">Home</a>\n" ++
             "          <a href=\"../papers/index.html\">Papers</a>\n          <a href=\"index.html\" aria-current=\"page\">Blogs &amp; Notes</a>\n" ++
+            "          <a href=\"../projects/\">Projects</a>\n" ++
             "          <a href=\"../reading-list/index.html\">Reading List</a>\n" ++
             "        </nav>\n      </header>\n\n      <main id=\"content\" class=\"page-grid page-grid-single\">\n        <article>\n" ++
             "          <p class=\"kicker\">Blogs</p>\n          <h1 class=\"page-title\">Blogs</h1>\n\n" ++

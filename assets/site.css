@@ -151,6 +151,36 @@ a:focus-visible {
   font-size: 1.3rem;
 }
 
+.project-list {
+  container-type: inline-size;
+}
+
+.project-embed {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+}
+
+.project-summary {
+  display: grid;
+  grid-template-columns: min(42%, 17rem) minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  max-width: 58rem;
+  padding: 1rem;
+  margin: 0 auto;
+}
+
+.project-summary img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-summary p {
+  margin: 0;
+}
+
 .item-list {
   display: grid;
   gap: 1.4rem;
@@ -273,5 +303,21 @@ a:focus-visible {
 
   .site-nav {
     gap: 0.5rem 0.8rem;
+  }
+}
+
+@container (max-width: 482px) {
+  .project-embed {
+    min-height: 24rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-summary {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-summary img {
+    max-width: 17rem;
   }
 }

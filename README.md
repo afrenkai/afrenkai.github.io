@@ -18,6 +18,12 @@ Copy [the Markdown post template](templates/blog-post.md) into `content/blogs/`.
 
 Run `./build.sh blogs` to rebuild the posts and index. Dated posts appear newest first, followed by undated posts.
 
+## Projects
+
+Put each mini page in `projects/<name>/index.html`. Copy the project section in [the Projects index](projects/index.html), then update the heading link, the iframe `src` and `title`, and the GitHub repository link and its accessible label. Adjust the iframe `height` to fit your preview.
+
+For an illustrated preview, copy an existing mini page and replace its `preview.jpg` and image description.
+
 ## Prod
 Run build and server:
 
