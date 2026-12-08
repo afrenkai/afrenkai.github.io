@@ -1,3 +1,7 @@
+---
+date: 2025-04-12 
+---
+
 - Type of LVM where each output sample $\hat{x}$ is generated from a **latent representation** $z$.
 - $z$ is sampled from some $P(z) \in \mathbb{R}^d$ assuming that $\int_{z}P$ is **tractable** and $P(z)$ is easy to sample from.
 - $\hat{x} = P_{\theta}(x | z) \in \mathbb{R}^m$ where $P_\theta$ is some decoder with params $\theta$

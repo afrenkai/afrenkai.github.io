@@ -1,3 +1,7 @@
+---
+date: 2025-05-05
+---
+
 # VQVAE
 
 - Vector Quantization: Map from $\mathbb{R}^m$ to $\mathcal{S} \in \mathbb{R}$ where $| \mathcal{S} | = K$ (assuming you want some $K$ classes) for vector output

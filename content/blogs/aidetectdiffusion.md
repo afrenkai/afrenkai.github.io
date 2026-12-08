@@ -1,10 +1,14 @@
+---
+date: 2026-09-22
+---
+
 # Learning to detect AI-Generated Content with Diffusion Models
 
-During my time at Pangram Labs, I have had the opportunity and agency to pursue a lot of what we call "moonshot" ideas. Most of them have not really panned out (due to my Shiny Object Syndrome), but one that did pan out were experiments with Discrete Diffusion Models: Masked and Uniform State Diffusion Language Models (M/USDLMs). 
+During my time at Pangram Labs, I had the opportunity and agency to pursue a lot of what we call "moonshot" ideas. Most of them have not really panned out (due to my Shiny Object Syndrome), but one that did pan out were experiments with Discrete Diffusion Models: Masked and Uniform State Diffusion Language Models (M/USDLMs). 
 
 ## A Brief Background on RAID
 
-A common benchmark used to evaluate the efficacy of an AI detection method is the (RAID)[linkhere] benchmark, created by Liam Dugan in 2024, with a separete track for COLING in 2025. Pangram already tops the COLING track, but has never been submitted to the main benchmark. This is both to ensure we do not corrupt our evaluation benchmarks with that of RAID's (so that we can be independently tested) and also because RAID has very old base models, which we do not target anymore (but encourage people to evaluate us on!). This is a product of the time RAID came out, but the field moves fast. Regardless, RAID is a very, very valuable benchmark and offers a plethora of insights into how AI detection is modeled in open source, how base models' latent signatures differ to that of those trained RLHF (reinforcement learning with human feedback) to follow instructions, and approaches that favor one or the other. 
+A common benchmark used to evaluate the efficacy of an AI detection method is the (RAID)[linkhere] benchmark, created by Liam Dugan in 2024, with a separete track for COLING in 2025. Pangram already tops the COLING track, but has never been submitted to the main benchmark. This is both to ensure they do not corrupt our evaluation benchmarks with that of RAID's (so that we can be independently tested) and also because RAID has very old base models, which we do not target anymore (but encourage people to evaluate us on!). This is a product of the time RAID came out, but the field moves fast. Regardless, RAID is a very, very valuable benchmark and offers a plethora of insights into how AI detection is modeled in open source, how base models' latent signatures differ to that of those trained RLHF (reinforcement learning with human feedback) to follow instructions, and approaches that favor one or the other. 
 
 ## Why Diffusion?
 

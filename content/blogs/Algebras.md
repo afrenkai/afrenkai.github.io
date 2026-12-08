@@ -1,3 +1,7 @@
+---
+date: 2026-07-03
+---
+
 # What is an Algebra?
 
 I am sure that you, at some point, went through high school or secondary school and took Algebra, but this is not what I mean by an algebra. My first encounter with the term **an** algebra was when I was learning stochastic differential equations. Pretty much one of the first things you get greeted with if you do any precursory reading on the topic is the concept of a $\sigma$ algebra. Instead of going down that rabbit hole (and save it for another day), I would like to instead go into the etymology and definition of exactly what an algebra exactly is. The secret is that there is no actual formal definition for what an algebra is. Separate subfields of math (and also computer science) have a different definition of what an algebra entails. I would also like to preempt criticism of sloppy definitions (especially from category theorists) with the statement that my knowledge of category theory is derived exactly from Riehl's Category Theory in Context and a bunch of videos from [Sheafification of G](https://www.youtube.com/@SheafificationOfG). 

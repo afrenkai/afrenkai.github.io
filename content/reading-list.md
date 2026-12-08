@@ -1,5 +1,5 @@
 # Reading List & Resources
-Unless otherwise specified, every single resource here should be free except for the textbooks at the bottom (I have tried to find a free pdf where possible if released by the authors). For PMPP specifically, I recommend avoiding the kindle version since they (*mazon) appear to have messed up the LaTeX conversion.  Please reach out if I missed something major, I definitely did! These are the papers/blogs that influenced me the most when I was learning, but something could have been omitted in lineage!
+Unless otherwise specified, every single resource here should be free except for the textbooks at the bottom (I have tried to find a free pdf where possible if released by the authors). For PMPP specifically, I recommend avoiding the kindle version since they (Amazon) appear to have messed up the LaTeX conversion.  Please reach out if I missed something major, I definitely did! These are the papers/blogs that influenced me the most when I was learning, but something could have been omitted in lineage!
 
 
 ## Mathematical Intuition
@@ -9,16 +9,16 @@ Unless otherwise specified, every single resource here should be free except for
 ## Statistics 
 - [Prediction Scoring of Data Discoveries](https://sites.stat.columbia.edu/gelman/research/published/Prediction_Scoring__Final_Draft_-2.pdf)
 
-## Measure Theory
 
 ## Machine Learning
-
+- 
 ## Deep Learning (Pre-Attention)
 - [Karpathy RNN Blog](https://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 
 ## Deep Learning (Post-Attention)
 - [Annotated Transformer by Sasha Rush](https://nlp.seas.harvard.edu/annotated-transformer/)
 - [NN Training by Karpathy](https://karpathy.github.io/2019/04/25/recipe/)
+
 ## Generative Modeling
 - [Original Score Matching](https://jmlr.org/papers/volume6/hyvarinen05a/hyvarinen05a.pdf)
 - [VAE](https://arxiv.org/pdf/1312.6114)
@@ -63,6 +63,18 @@ Unless otherwise specified, every single resource here should be free except for
 - [Hamiltonian MCMC](https://arxiv.org/pdf/1206.1901)
 - [Doob H-Transforms](https://linbaba.wordpress.com/2010/06/02/doob-h-transforms/)
 
+## Measure Transport
+- [An Introduction to Sampling Via Measure Transport](https://arxiv.org/pdf/1602.05023)
+- [Normalizing Flows for Probailistic Modeling and Inference](https://jmlr.org/papers/v22/19-1028.html)
+- [Computational Optimal Transport](https://arxiv.org/pdf/1803.00567)
+- [Optimal Transport, Old and New](http://elenaher.dinauz.org/B07D.StFlour.pdf)
+- [Neural ODEs](https://arxiv.org/pdf/1806.07366)
+- [Flow Matching for Generative Modeling](https://arxiv.org/pdf/2210.02747)
+- [Stochastic Interpolants: A Unifying Framework for Flows and Diffusions](https://www.jmlr.org/papers/v26/23-1605.html)
+- [Flow Map Matching With Stochastic Interpolants](https://arxiv.org/pdf/2406.07507)
+- [Improving and generalizing flow-based generative models with minibatch optimal transport](https://arxiv.org/pdf/2302.00482)
+- [MeanFlow](https://arxiv.org/pdf/2505.13447)
+
 ## ML Systems
 - [SBO and LBO explained](https://veitner.bearblog.dev/sbo-and-lbo-explained-visually/)
 - [CuTEDSL Algebra](https://arxiv.org/pdf/2603.02298)
@@ -75,6 +87,7 @@ Unless otherwise specified, every single resource here should be free except for
 - [Muon](https://kellerjordan.github.io/posts/muon/)
 - [Polar Express](https://openreview.net/pdf?id=yRtgZ1K8hO)
 - [Coordinate Descent](https://arxiv.org/pdf/2509.02046)
+- [Modular Manifolds (Stiefel Manifold Muon)](https://thinkingmachines.ai/blog/modular-manifolds/)
 - [MuonH](https://arxiv.org/pdf/2606.16899v1)
 
 ## Reinforcement Learning
@@ -84,9 +97,14 @@ Unless otherwise specified, every single resource here should be free except for
  - [Understanding Deep Learning](https://udlbook.github.io/udlbook/) 
  - [PPMP]()
  - [Markov Chains and Mixing Times](https://pages.uoregon.edu/dlevin/MARKOV/markovmixing.pdf)
+ - [Stochastic Differential Equations](https://stevencjxie8.com/files/refs/ref13.pdf)
+ - [Matrix Cookbook](https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf)
+ - [Jax Scaling Book](https://jax-ml.github.io/scaling-book/)
+ - [Optimal Transport for Applied Mathematicians](https://math.univ-lyon1.fr/~santambrogio/OTAM-cvgmt.pdf)
 
 ## Misc. Gems
 - [Starmie](https://arxiv.org/pdf/2210.01922)
 - [Autodiff Theory and Practice](https://arxiv.org/pdf/2207.06114)
 - [Entirety of Misha Gromov's Site](https://cims.nyu.edu/~gromov/)
 - [Alex Theirry Notes](https://alexxthiery.github.io/notes/index_notes.html)
+- [CompletedP](https://arxiv.org/pdf/2512.22382)
